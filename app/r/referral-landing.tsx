@@ -69,29 +69,56 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
             فتح تطبيق EURO CARS
           </a>
         ) : (
-          <div className="store-buttons">
-            <a
-              className="open-button store-button"
-              href="https://play.google.com/store/apps/details?id=com.eurocars.euro_cars"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span className="store-mark" aria-hidden="true">▶</span>
-              <span>تحميل التطبيق من Google Play</span>
-            </a>
-            <div className="open-button store-button store-disabled" aria-disabled="true">
-              <span className="store-mark apple-mark" aria-hidden="true">●</span>
-              <span>App Store <small>قريباً</small></span>
+          <div className="store-options">
+            <div className="store-option">
+              <p className="store-caption">لأجهزة Android</p>
+              <a
+                className="store-badge google-badge"
+                href="https://play.google.com/store/apps/details?id=com.eurocars.euro_cars"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="تحميل EURO CARS من Google Play"
+              >
+                <svg className="badge-icon google-icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="#00D6FF" d="M7.2 4.7 27 24 7.2 43.3c-.8-.7-1.2-1.8-1.2-3.3V8c0-1.5.4-2.6 1.2-3.3Z"/>
+                  <path fill="#00F076" d="m7.2 4.7 23.1 13.1L27 24 7.2 4.7Z"/>
+                  <path fill="#FFCE00" d="M30.3 17.8 41 23.9c2.4 1.4 2.4 2.8 0 4.2l-10.7 6.1L27 24l3.3-6.2Z"/>
+                  <path fill="#FF3A44" d="M7.2 43.3 30.3 30.2 27 24 7.2 43.3Z"/>
+                </svg>
+                <span className="badge-copy"><small>احصل عليه من</small><strong>Google Play</strong></span>
+              </a>
             </div>
-            <a
-              className="open-button store-button pwa-button"
-              href="https://euro-parts-pwa.onrender.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span className="store-mark" aria-hidden="true">⌂</span>
-              <span>تثبيت التطبيق على iPhone</span>
-            </a>
+
+            <div className="store-option">
+              <p className="store-caption">لأجهزة iPhone و iPad</p>
+              <div className="store-badge disabled-badge" aria-disabled="true">
+                <svg className="badge-icon apple-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M16.7 12.8c0-2 1.6-3 1.7-3.1a3.7 3.7 0 0 0-2.9-1.6c-1.2-.1-2.3.7-2.9.7s-1.5-.7-2.5-.7a3.9 3.9 0 0 0-3.3 2c-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2s1.3-.6 2.5-.6 1.5.6 2.5.6 1.7-.9 2.4-1.9a8 8 0 0 0 1.1-2.2 3.5 3.5 0 0 1-2.1-3.2ZM14.8 6.8a3.6 3.6 0 0 0 .8-2.6 3.7 3.7 0 0 0-2.4 1.2 3.4 3.4 0 0 0-.8 2.5 3.1 3.1 0 0 0 2.4-1.1Z"/>
+                </svg>
+                <span className="badge-copy"><small>قريباً على</small><strong>App Store</strong></span>
+                <span className="coming-soon">قريباً</span>
+              </div>
+            </div>
+
+            <div className="store-option">
+              <p className="store-caption">تثبيت مباشر على iPhone بدون App Store</p>
+              <a
+                className="store-badge pwa-badge"
+                href="https://euro-parts-pwa.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="فتح نسخة الويب لتثبيت EURO CARS على iPhone"
+              >
+                <svg className="badge-icon pwa-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="5" y="2.5" width="14" height="19" rx="2.5" stroke="currentColor" strokeWidth="1.8"/>
+                  <path d="M10 18.2h4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/>
+                </svg>
+                <span className="badge-copy"><small>نسخة الويب</small><strong>تثبيت PWA</strong></span>
+                <svg className="external-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M14 4h6v6M20 4l-9 9M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </a>
+            </div>
           </div>
         )}
 
