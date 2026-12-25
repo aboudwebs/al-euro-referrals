@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "EURO CARS | دعوة المسوّق",
-  description: "افتح دعوة المسوّق وتابع التسجيل في تطبيق EURO CARS.",
+  title: "Euro Parts",
+  description: "Euro Parts",
   robots: { index: false, follow: false },
 };
 
