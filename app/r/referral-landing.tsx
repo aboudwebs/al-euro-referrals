@@ -54,19 +54,46 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
           </div>
         ) : null}
 
-        <a
-          className="open-button"
-          href="#open-app"
-          onClick={(event) => {
-            event.preventDefault();
-            openApp();
-          }}
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
-            <path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" />
-          </svg>
-          فتح تطبيق EURO CARS
-        </a>
+        {code ? (
+          <a
+            className="open-button"
+            href="#open-app"
+            onClick={(event) => {
+              event.preventDefault();
+              openApp();
+            }}
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" />
+            </svg>
+            فتح تطبيق EURO CARS
+          </a>
+        ) : (
+          <div className="store-buttons">
+            <a
+              className="open-button store-button"
+              href="https://play.google.com/store/apps/details?id=com.eurocars.euro_cars"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="store-mark" aria-hidden="true">▶</span>
+              <span>تحميل التطبيق من Google Play</span>
+            </a>
+            <div className="open-button store-button store-disabled" aria-disabled="true">
+              <span className="store-mark apple-mark" aria-hidden="true">●</span>
+              <span>App Store <small>قريباً</small></span>
+            </div>
+            <a
+              className="open-button store-button pwa-button"
+              href="https://euro-parts-pwa.onrender.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="store-mark" aria-hidden="true">⌂</span>
+              <span>تثبيت التطبيق على iPhone</span>
+            </a>
+          </div>
+        )}
 
         <p className="hint">
           {code
