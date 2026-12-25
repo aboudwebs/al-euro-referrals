@@ -80,10 +80,10 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
                 aria-label="تحميل EURO CARS من Google Play"
               >
                 <svg className="badge-icon google-icon" viewBox="0 0 48 48" aria-hidden="true">
-                  <path fill="#00D6FF" d="M7.2 4.7 27 24 7.2 43.3c-.8-.7-1.2-1.8-1.2-3.3V8c0-1.5.4-2.6 1.2-3.3Z"/>
-                  <path fill="#00F076" d="m7.2 4.7 23.1 13.1L27 24 7.2 4.7Z"/>
-                  <path fill="#FFCE00" d="M30.3 17.8 41 23.9c2.4 1.4 2.4 2.8 0 4.2l-10.7 6.1L27 24l3.3-6.2Z"/>
-                  <path fill="#FF3A44" d="M7.2 43.3 30.3 30.2 27 24 7.2 43.3Z"/>
+                  <path fill="#00D7FE" d="M6.2 3.4c-.8.5-1.2 1.4-1.2 2.8v35.6c0 1.4.4 2.3 1.2 2.8L25.8 24 6.2 3.4Z"/>
+                  <path fill="#00F076" d="M6.2 3.4 31.7 17.8 25.8 24 6.2 3.4Z"/>
+                  <path fill="#FFCE00" d="m31.7 17.8 9.1 5.1c2.1 1.2 2.1 2.8 0 4l-9.1 5.1L25.8 24l5.9-6.2Z"/>
+                  <path fill="#FF3A44" d="M6.2 44.6 31.7 30.2 25.8 24 6.2 44.6Z"/>
                 </svg>
                 <span className="badge-copy"><small>احصل عليه من</small><strong>Google Play</strong></span>
               </a>
