@@ -98,7 +98,7 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
         <p className="hint">
           {code
             ? "إذا لم يفتح التطبيق، تأكد من تثبيته ثم اضغط زر الفتح مرة أخرى."
-            : "إذا لم يكن التطبيق مثبتاً على جهازك، ستحتاج إلى تثبيته قبل المتابعة."}
+            : "اختر طريقة التثبيت المناسبة لجهازك، ويمكن لمستخدمي iPhone تثبيت نسخة الويب مباشرة."}
         </p>
         <div className="separator" />
         <p className="footer">EURO CARS · قطع السيارات الأوروبية</p>
