@@ -32,7 +32,7 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
       <section className="invite-card">
         <div className="app-icon">
           <img
-            src="/euro-icon.png"
+            src="/euro-icon.jpg"
             alt="EURO CARS"
             width={96}
             height={96}
