@@ -68,6 +68,12 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
             </svg>
             فتح تطبيق EURO CARS
           </a>
+          <a className="download-button" href="/r?launch=0">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+            </svg>
+            تحميل التطبيق
+          </a>
         ) : (
           <div className="store-options">
             <div className="store-option">
