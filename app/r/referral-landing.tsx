@@ -55,6 +55,7 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
         ) : null}
 
         {code ? (
+          <>
           <a
             className="open-button"
             href="#open-app"
@@ -74,6 +75,7 @@ export default function ReferralLanding({ code, signature, autoLaunch }: Props) 
             </svg>
             تحميل التطبيق
           </a>
+          </>
         ) : (
           <div className="store-options">
             <div className="store-option">
